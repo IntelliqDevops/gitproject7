@@ -1,0 +1,12 @@
+1 command
+2 shell 
+3 user (name,password,uid,home,shell,comment)
+4 file (name,state,owner,group,mode)
+5 apt (name,state,update_cache)
+6 service(name,state)
+7 copy (src,dest,content,owner,group,mode)
+8 get_url (url,dest)
+9 uri (url,status_code)
+10 replace (regexp,replace,path)
+11 fetch(src,dest)
+12 git (repo,dest)

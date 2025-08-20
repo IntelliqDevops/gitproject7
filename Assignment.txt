@@ -1,0 +1,16 @@
+Assignment
+=======================
+Scenario: You want a Jenkins job to run every time code is pushed to a specific Git branch.
+          How would you configure this in Jenkins?
+
+Scenario: A useful bug fix was made in the dev branch, and you want to apply just that one commit to the main branch without merging the whole branch. How do you do that?
+
+Scenario: You committed a file that should have been ignored, such as a .env file.
+          How do you remove this file from the repo history and ensure it’s ignored in the future?
+
+Scenario: You have a Jenkins job that should trigger another job only if the current one succeeds.
+          How would you implement this dependency?
+
+
+Send the solutions to email: selenium.saikrishna@gmail.om
+
