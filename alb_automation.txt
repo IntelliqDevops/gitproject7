@@ -1,0 +1,6 @@
+1 Capture info about vpc and sybnets
+2 Create an ec2 instance based on customised AMI that we created
+3 Create a alb -->target groups and link with the ec2 instance that we created
+4 Create a autoscaling group
+  a) Create a launch configuration template based on the AMI we created
+  b) Create a autoscaling group and link with the alb
